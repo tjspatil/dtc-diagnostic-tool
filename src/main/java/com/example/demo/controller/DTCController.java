@@ -1,18 +1,19 @@
 package com.example.demo.controller;
 
 /**
- * JavaFX Controller for DTC Management Interface
+ * JavaFX Controller for Automotive DTC Management Interface
  * 
- * Handles user interactions for loading, filtering, searching,
- * and exporting automotive diagnostic trouble codes.
+ * Professional diagnostic trouble code management system designed for
+ * automotive service centers, fleet management, and vehicle diagnostics.
  * 
  * Features:
- * - Asynchronous file loading (CSV/JSON)
- * - Real-time search and filtering
- * - Professional PDF report generation
- * - Responsive UI with progress indicators
+ * - Asynchronous file loading (CSV/JSON) for ECU diagnostic data
+ * - Real-time search and filtering for efficient DTC analysis
+ * - Professional PDF report generation for service documentation
+ * - Responsive UI optimized for automotive technician workflows
+ * - Industry-standard DTC status lifecycle management
  * 
- * @author Tejas Patil
+ * @author Tejas Patil - Vehicle Diagnostics Software Engineer
  * @version 1.0
  * @since 2025
  */

@@ -53,4 +53,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-*Developed by Tejas Patil - Full Stack Java Developer*
+*Developed by Tejas Patil - Vehicle Diagnostics Software Engineer*  
+*Specialized in automotive diagnostic systems and ECU communication protocols*

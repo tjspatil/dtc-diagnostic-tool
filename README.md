@@ -8,7 +8,13 @@ A powerful JavaFX application for managing and analyzing Diagnostic Trouble Code
 
 ## 🚗 Overview
 
-This application provides a comprehensive solution for automotive technicians and engineers to load, analyze, and manage Diagnostic Trouble Codes (DTCs). It supports both CSV and JSON file formats and offers advanced filtering, searching, and reporting capabilities.
+This application provides a comprehensive solution for **Vehicle Diagnostics Software Engineers**, automotive technicians, and service professionals to load, analyze, and manage Diagnostic Trouble Codes (DTCs). It supports both CSV and JSON file formats and offers advanced filtering, searching, and reporting capabilities.
+
+**Perfect for automotive professionals working with:**
+- 🔧 ECU diagnostic data analysis
+- 📊 Fleet management DTC reporting  
+- 🚗 Vehicle service center operations
+- 📈 Diagnostic trend analysis and documentation
 
 ## ✨ Key Features
 
@@ -147,26 +153,30 @@ mvn clean package
 
 ## 👨‍💻 **About the Developer**
 
-**Tejas Patil** - Full Stack Java Developer  
+**Tejas Patil** - Vehicle Diagnostics Software Engineer  
 
-This project demonstrates expertise in:
+This project demonstrates specialized expertise in automotive software development:
+- ✅ **Automotive Diagnostics Systems** (DTC Management, ECU Communication)
 - ✅ **Enterprise Java Development** (Spring Framework, Maven, JUnit)
 - ✅ **Desktop Application Development** (JavaFX, FXML, UI/UX Design)
-- ✅ **Software Architecture** (MVC, Dependency Injection, Design Patterns)
-- ✅ **Cross-platform Development** (Windows .exe, macOS .app, Universal JAR)
+- ✅ **Vehicle Communication Protocols** (OBD-II, CAN Bus, UDS Standards)
+- ✅ **Diagnostic Data Processing** (CSV/JSON Parsing, Real-time Analysis)
+- ✅ **Cross-platform Automotive Tools** (Windows .exe, macOS .app, Universal JAR)
 - ✅ **Professional Development Practices** (Git, Documentation, Testing)
 - ✅ **Modern Java Features** (Java 17+, Streams, Lambda Expressions)
 
-### 🎯 **Key Technical Achievements**
-- Built complete enterprise application from scratch
-- Implemented professional UI with real-time filtering and search
-- Created cross-platform distribution packages
-- Integrated multiple third-party libraries seamlessly
-- Followed industry best practices for code organization
-- Comprehensive error handling and user experience optimization
+### 🎯 **Automotive Software Engineering Achievements**
+- Built complete diagnostic trouble code management system from scratch
+- Implemented industry-standard DTC status lifecycle management
+- Created professional automotive reporting tools with PDF generation
+- Designed user-friendly interface for automotive technicians
+- Integrated multiple data formats commonly used in automotive diagnostics
+- Followed automotive software development best practices
+- Comprehensive error handling for mission-critical diagnostic operations
 
-**Built with ❤️ for automotive professionals**
+**Built with ❤️ for automotive professionals by a Vehicle Diagnostics Software Engineer**
 
 ---
 
-*Interested in collaborating? Let's connect and build amazing software together!*
+*Specialized in automotive diagnostic systems and vehicle communication protocols*  
+*Ready to contribute to cutting-edge automotive software development teams!*
