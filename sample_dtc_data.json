@@ -1,0 +1,76 @@
+{
+  "dtcCodes": [
+    {
+      "code": "P0300",
+      "description": "Random/Multiple Cylinder Misfire Detected",
+      "status": "Active",
+      "possibleCause": "Faulty spark plugs or ignition coils",
+      "system": "Engine",
+      "severity": "High",
+      "timestamp": "2025-11-01 08:30"
+    },
+    {
+      "code": "P0171",
+      "description": "System Too Lean (Bank 1)",
+      "status": "Active",
+      "possibleCause": "Vacuum leak or faulty MAF sensor",
+      "system": "Fuel System",
+      "severity": "Medium",
+      "timestamp": "2025-11-01 09:15"
+    },
+    {
+      "code": "P0420",
+      "description": "Catalyst System Efficiency Below Threshold",
+      "status": "Confirmed",
+      "possibleCause": "Catalytic converter failure",
+      "system": "Emissions",
+      "severity": "High",
+      "timestamp": "2025-10-30 14:20"
+    },
+    {
+      "code": "P0101",
+      "description": "Mass Air Flow Circuit Range/Performance",
+      "status": "Inactive",
+      "possibleCause": "Dirty or faulty MAF sensor",
+      "system": "Engine",
+      "severity": "Medium",
+      "timestamp": "2025-10-28 16:45"
+    },
+    {
+      "code": "P0441",
+      "description": "Evaporative Emission Control System Incorrect Purge Flow",
+      "status": "Pending",
+      "possibleCause": "EVAP system leak or faulty purge valve",
+      "system": "Emissions",
+      "severity": "Low",
+      "timestamp": "2025-11-01 10:00"
+    },
+    {
+      "code": "P0562",
+      "description": "System Voltage Low",
+      "status": "Active",
+      "possibleCause": "Weak battery or charging system issue",
+      "system": "Electrical",
+      "severity": "Medium",
+      "timestamp": "2025-11-01 11:30"
+    },
+    {
+      "code": "P0715",
+      "description": "Input/Turbine Speed Sensor Circuit Malfunction",
+      "status": "Permanent",
+      "possibleCause": "Faulty transmission speed sensor",
+      "system": "Transmission",
+      "severity": "High",
+      "timestamp": "2025-10-27 12:00"
+    },
+    {
+      "code": "U0100",
+      "description": "Lost Communication With ECM/PCM",
+      "status": "Active",
+      "possibleCause": "CAN bus communication failure",
+      "system": "Network",
+      "severity": "High",
+      "timestamp": "2025-11-01 12:15"
+    }
+  ]
+}
