@@ -1,8 +1,10 @@
 # DTC Diagnostic Tool
 
-A powerful JavaFX application for managing and analyzing Diagnostic Trouble Codes (DTCs) from automotive ECUs, built with Spring Framework and Maven.
+**Developed by Tejas Patil**
 
-![DTC Application](https://img.shields.io/badge/JavaFX-21.0.1-blue) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-green) ![Maven](https://img.shields.io/badge/Maven-3.9.11-orange)
+A powerful JavaFX application for managing and analyzing Diagnostic Trouble Codes (DTCs) from automotive ECUs, built with Spring Framework and Maven. This project demonstrates enterprise-level software architecture, modern UI development, and professional development practices.
+
+![DTC Application](https://img.shields.io/badge/JavaFX-21.0.1-blue) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-green) ![Maven](https://img.shields.io/badge/Maven-3.9.11-orange) ![Java](https://img.shields.io/badge/Java-17+-red) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ## 🚗 Overview
 
@@ -74,15 +76,29 @@ P0171,System Too Lean (Bank 1),Active,Vacuum leak or faulty MAF sensor,Fuel Syst
 }
 ```
 
-## 🛠️ Technical Stack
+## 🛠️ Technical Stack & Architecture
 
-- **Frontend**: JavaFX 21.0.1 with FXML
-- **Backend**: Spring Boot 3.2.0 / Spring Framework
-- **Build Tool**: Maven 3.9.11
-- **PDF Generation**: iText 5.5.13.3
-- **CSV Processing**: OpenCSV 5.9
-- **JSON Processing**: Jackson 2.15.2
-- **Java Version**: Java 17+
+This project showcases proficiency in modern Java development practices:
+
+- **Frontend**: JavaFX 21.0.1 with FXML (MVC Architecture)
+- **Backend**: Spring Boot 3.2.0 / Spring Framework (Dependency Injection)
+- **Build Tool**: Maven 3.9.11 (Multi-module project structure)
+- **PDF Generation**: iText 5.5.13.3 (Document processing)
+- **CSV Processing**: OpenCSV 5.9 (Data parsing & validation)
+- **JSON Processing**: Jackson 2.15.2 (REST API ready)
+- **Testing**: JUnit 5 (Unit & Integration tests)
+- **Distribution**: JPackage & Launch4j (Cross-platform deployment)
+- **Version Control**: Git with professional commit practices
+- **Java Version**: Java 17+ (Modern language features)
+
+### 🏗️ **Software Architecture Highlights**
+- **Clean Architecture**: Clear separation of concerns (Model-View-Controller)
+- **Dependency Injection**: Spring Framework for loose coupling
+- **Service Layer Pattern**: Business logic encapsulation
+- **Observer Pattern**: Real-time UI updates and filtering
+- **Factory Pattern**: PDF export service implementation
+- **Exception Handling**: Comprehensive error management
+- **Async Processing**: Non-blocking file operations
 
 ## 📦 Installation & Distribution
 
@@ -129,4 +145,28 @@ mvn clean package
 
 ---
 
+## 👨‍💻 **About the Developer**
+
+**Tejas Patil** - Full Stack Java Developer  
+
+This project demonstrates expertise in:
+- ✅ **Enterprise Java Development** (Spring Framework, Maven, JUnit)
+- ✅ **Desktop Application Development** (JavaFX, FXML, UI/UX Design)
+- ✅ **Software Architecture** (MVC, Dependency Injection, Design Patterns)
+- ✅ **Cross-platform Development** (Windows .exe, macOS .app, Universal JAR)
+- ✅ **Professional Development Practices** (Git, Documentation, Testing)
+- ✅ **Modern Java Features** (Java 17+, Streams, Lambda Expressions)
+
+### 🎯 **Key Technical Achievements**
+- Built complete enterprise application from scratch
+- Implemented professional UI with real-time filtering and search
+- Created cross-platform distribution packages
+- Integrated multiple third-party libraries seamlessly
+- Followed industry best practices for code organization
+- Comprehensive error handling and user experience optimization
+
 **Built with ❤️ for automotive professionals**
+
+---
+
+*Interested in collaborating? Let's connect and build amazing software together!*

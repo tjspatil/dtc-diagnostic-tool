@@ -5,13 +5,34 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     
-    <groupId>com.example</groupId>
-    <artifactId>spring-framework-demo</artifactId>
+    <groupId>com.tejaspatil</groupId>
+    <artifactId>dtc-diagnostic-tool</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
     
-    <name>Spring Framework Demo</name>
-    <description>A basic Java project using Spring Framework with Maven</description>
+    <name>DTC Diagnostic Tool</name>
+    <description>Professional JavaFX application for automotive diagnostic trouble code management and analysis</description>
+    <url>https://github.com/tejaspatil/dtc-diagnostic-tool</url>
+    
+    <developers>
+        <developer>
+            <id>tejaspatil</id>
+            <name>Tejas Patil</name>
+            <email>tjspatil@example.com</email>
+            <roles>
+                <role>Full Stack Java Developer</role>
+                <role>Software Architect</role>
+            </roles>
+        </developer>
+    </developers>
+    
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
     
     <properties>
         <maven.compiler.source>17</maven.compiler.source>

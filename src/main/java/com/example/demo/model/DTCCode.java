@@ -4,7 +4,14 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 /**
- * Model class representing a Diagnostic Trouble Code (DTC)
+ * DTC (Diagnostic Trouble Code) Data Model
+ * 
+ * Represents automotive diagnostic trouble codes with comprehensive
+ * information including status, severity, and system classification.
+ * 
+ * @author Tejas Patil
+ * @version 1.0
+ * @since 2025
  */
 public class DTCCode {
     private String code;
