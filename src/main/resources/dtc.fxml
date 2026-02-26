@@ -3,66 +3,69 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.controller.DTCController">
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.controller.DTCController" styleClass="root">
    <top>
-      <VBox spacing="10.0">
+      <VBox spacing="0">
          <children>
-            <!-- Title -->
-            <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Diagnostic Trouble Codes (DTC) Manager" />
-            
-            <!-- Control Panel -->
-            <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <!-- Header with title -->
+            <VBox styleClass="toolbar">
+               <padding><Insets bottom="12" left="16" right="16" top="16" /></padding>
                <children>
-                  <Button fx:id="loadFileButton" mnemonicParsing="false" onAction="#onLoadFile" text="Load File" />
-                  <Button fx:id="exportPdfButton" mnemonicParsing="false" onAction="#onExportPDF" text="Export PDF" />
-                  <Separator orientation="VERTICAL" />
-                  <Label text="Search:" />
-                  <TextField fx:id="searchField" onKeyReleased="#onSearch" prefWidth="200.0" promptText="Search by code, description, or cause..." />
-                  <Separator orientation="VERTICAL" />
-                  <Label text="Filter:" />
-                  <ComboBox fx:id="statusFilter" onAction="#onFilterChange" prefWidth="120.0" />
-                  <CheckBox fx:id="activeOnlyFilter" mnemonicParsing="false" onAction="#onFilterChange" text="Active Only" />
+                  <Label styleClass="header-title" text="Diagnostic Trouble Codes (DTC) Manager" />
+                  <HBox alignment="CENTER_LEFT" spacing="12" style="-fx-padding: 8 0 0 0;">
+                     <children>
+                        <Button fx:id="loadFileButton" mnemonicParsing="false" onAction="#onLoadFile" styleClass="button-primary" text="Load File" />
+                        <Button fx:id="exportPdfButton" mnemonicParsing="false" onAction="#onExportPDF" styleClass="button-secondary" text="Export PDF" />
+                        <Separator orientation="VERTICAL" prefHeight="24.0" />
+                        <Label styleClass="toolbar-label" text="Search" />
+                        <TextField fx:id="searchField" onKeyReleased="#onSearch" prefWidth="240.0" promptText="Search by code, description, or cause..." styleClass="text-field" />
+                        <Label styleClass="toolbar-label" text="Status" />
+                        <ComboBox fx:id="statusFilter" onAction="#onFilterChange" prefWidth="130.0" styleClass="combo-box" />
+                        <CheckBox fx:id="activeOnlyFilter" mnemonicParsing="false" onAction="#onFilterChange" styleClass="check-box" text="Active only" />
+                     </children>
+                  </HBox>
                </children>
-            </HBox>
-            
-            <!-- Statistics Panel -->
-            <HBox alignment="CENTER_LEFT" spacing="20.0" style="-fx-background-color: #f0f0f0; -fx-padding: 10;">
+            </VBox>
+            <!-- Statistics -->
+            <HBox alignment="CENTER_LEFT" spacing="24" styleClass="stats-panel">
                <children>
-                  <Label fx:id="totalLabel" text="Total: 0" />
-                  <Label fx:id="activeLabel" text="Active: 0" />
-                  <Label fx:id="inactiveLabel" text="Inactive: 0" />
-                  <Label fx:id="fileInfoLabel" text="No file loaded" />
+                  <Label fx:id="totalLabel" styleClass="stat-label stat-total" text="Total: 0" />
+                  <Label fx:id="activeLabel" styleClass="stat-label stat-active" text="Active: 0" />
+                  <Label fx:id="inactiveLabel" styleClass="stat-label stat-inactive" text="Inactive: 0" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label fx:id="fileInfoLabel" styleClass="stat-label stat-file" text="No file loaded" />
                </children>
             </HBox>
          </children>
-         <padding>
-            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
-         </padding>
       </VBox>
    </top>
-   
+
    <center>
-      <!-- DTC Table -->
-      <TableView fx:id="dtcTable" prefHeight="400.0">
-         <columns>
-            <TableColumn fx:id="codeColumn" minWidth="80.0" prefWidth="100.0" text="Code" />
-            <TableColumn fx:id="descriptionColumn" minWidth="200.0" prefWidth="250.0" text="Description" />
-            <TableColumn fx:id="statusColumn" minWidth="80.0" prefWidth="100.0" text="Status" />
-            <TableColumn fx:id="systemColumn" minWidth="80.0" prefWidth="120.0" text="System" />
-            <TableColumn fx:id="severityColumn" minWidth="70.0" prefWidth="80.0" text="Severity" />
-            <TableColumn fx:id="causesColumn" minWidth="150.0" prefWidth="200.0" text="Possible Cause" />
-            <TableColumn fx:id="timestampColumn" minWidth="120.0" prefWidth="140.0" text="Timestamp" />
-         </columns>
-         <columnResizePolicy>
-            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
-         </columnResizePolicy>
-      </TableView>
+      <StackPane>
+         <TableView fx:id="dtcTable" prefHeight="400.0" styleClass="table-view">
+            <columns>
+               <TableColumn fx:id="codeColumn" minWidth="80.0" prefWidth="100.0" text="Code" />
+               <TableColumn fx:id="descriptionColumn" minWidth="200.0" prefWidth="260.0" text="Description" />
+               <TableColumn fx:id="statusColumn" minWidth="90.0" prefWidth="100.0" text="Status" />
+               <TableColumn fx:id="systemColumn" minWidth="90.0" prefWidth="120.0" text="System" />
+               <TableColumn fx:id="severityColumn" minWidth="80.0" prefWidth="90.0" text="Severity" />
+               <TableColumn fx:id="causesColumn" minWidth="160.0" prefWidth="220.0" text="Possible Cause" />
+               <TableColumn fx:id="timestampColumn" minWidth="120.0" prefWidth="140.0" text="Timestamp" />
+            </columns>
+            <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY" /></columnResizePolicy>
+         </TableView>
+         <!-- Empty state placeholder (visible when no data) -->
+         <VBox fx:id="emptyStatePane" alignment="CENTER" managed="false" styleClass="empty-state" visible="false">
+            <Label text="No DTC data loaded" wrapText="true" />
+            <Label styleClass="hint" text="Click &quot;Load File&quot; and choose a CSV or JSON file to get started." wrapText="true" />
+         </VBox>
+      </StackPane>
    </center>
-   
+
    <bottom>
-      <!-- Status Bar -->
-      <HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #e0e0e0; -fx-padding: 8;">
+      <HBox alignment="CENTER_LEFT" spacing="12" styleClass="status-bar">
          <children>
             <Label fx:id="statusLabel" text="Ready" />
             <Region HBox.hgrow="ALWAYS" />

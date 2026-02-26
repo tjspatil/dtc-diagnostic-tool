@@ -32,7 +32,8 @@ public class JavaFxApplication extends Application {
         Parent root = loader.load();
         
         // Create and configure the scene
-        Scene scene = new Scene(root, 1000, 700);
+        Scene scene = new Scene(root, 1100, 720);
+        scene.getStylesheets().add(getClass().getResource("/dtc.css").toExternalForm());
         primaryStage.setTitle("DTC Diagnostic Tool");
         primaryStage.setScene(scene);
         primaryStage.show();

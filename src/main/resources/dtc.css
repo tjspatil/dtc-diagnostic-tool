@@ -1,0 +1,186 @@
+/* DTC Diagnostic Tool - Modern GUI Theme */
+
+/* Root and background */
+.root {
+    -fx-font-family: "Segoe UI", "SF Pro Display", system-ui, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f5f6f8;
+}
+
+/* Header / Title */
+.header-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a237e;
+    -fx-padding: 4 0 8 0;
+}
+
+/* Toolbar / Control panel */
+.toolbar {
+    -fx-background-color: #ffffff;
+    -fx-padding: 12 16;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 6, 0, 0, 2);
+}
+
+/* Primary action buttons */
+.button-primary {
+    -fx-background-color: #3949ab;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.button-primary:hover {
+    -fx-background-color: #303f9f;
+}
+.button-primary:pressed {
+    -fx-background-color: #1a237e;
+}
+.button-primary:disabled {
+    -fx-background-color: #b0bec5;
+    -fx-text-fill: #78909c;
+    -fx-cursor: default;
+}
+
+/* Secondary / PDF export button */
+.button-secondary {
+    -fx-background-color: #e8eaf6;
+    -fx-text-fill: #3949ab;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.button-secondary:hover {
+    -fx-background-color: #c5cae9;
+}
+.button-secondary:pressed {
+    -fx-background-color: #9fa8da;
+}
+.button-secondary:disabled {
+    -fx-background-color: #eceff1;
+    -fx-text-fill: #90a4ae;
+    -fx-cursor: default;
+}
+
+/* Text field */
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 6;
+    -fx-padding: 8 12;
+    -fx-pref-height: 36;
+    -fx-font-size: 13px;
+}
+.text-field:focused {
+    -fx-border-color: #3949ab;
+    -fx-border-width: 2;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 6;
+    -fx-pref-height: 36;
+}
+.combo-box:focused {
+    -fx-border-color: #3949ab;
+}
+
+/* Labels in toolbar */
+.toolbar-label {
+    -fx-text-fill: #546e7a;
+    -fx-font-weight: bold;
+}
+
+/* Statistics panel */
+.stats-panel {
+    -fx-background-color: linear-gradient(to bottom, #e8eaf6 0%, #e3f2fd 100%);
+    -fx-padding: 12 16;
+    -fx-spacing: 24;
+}
+
+.stat-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #37474f;
+    -fx-font-size: 13px;
+}
+
+.stat-total { -fx-text-fill: #1565c0; }
+.stat-active { -fx-text-fill: #c62828; }
+.stat-inactive { -fx-text-fill: #2e7d32; }
+.stat-file { -fx-text-fill: #5c6bc0; -fx-font-style: italic; }
+
+/* Table view */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1 0 0 0;
+    -fx-background-radius: 0;
+}
+.table-view .column-header {
+    -fx-background-color: #3949ab;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 8;
+    -fx-font-size: 12px;
+}
+.table-view .column-header-background {
+    -fx-background-color: #3949ab;
+}
+.table-view .table-row-cell:odd {
+    -fx-background-color: #fafafa;
+}
+.table-view .table-row-cell:selected {
+    -fx-background-color: #c5cae9;
+}
+.table-view .table-cell {
+    -fx-padding: 8 10;
+    -fx-font-size: 12px;
+}
+.table-view .table-row-cell:empty .table-cell {
+    -fx-border-width: 0;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: #37474f;
+    -fx-padding: 8 16;
+    -fx-spacing: 12;
+}
+.status-bar .label {
+    -fx-text-fill: #eceff1;
+    -fx-font-size: 12px;
+}
+
+/* Empty state placeholder */
+.empty-state {
+    -fx-background-color: #fafafa;
+    -fx-padding: 48;
+    -fx-alignment: center;
+}
+.empty-state .label {
+    -fx-text-fill: #78909c;
+    -fx-font-size: 15px;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+.empty-state .hint {
+    -fx-text-fill: #90a4ae;
+    -fx-font-size: 13px;
+    -fx-padding: 8 0 0 0;
+}
+
+/* Checkbox */
+.check-box {
+    -fx-text-fill: #37474f;
+}
+.check-box .box {
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}

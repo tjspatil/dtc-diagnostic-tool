@@ -30,6 +30,7 @@ import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.scene.layout.VBox;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -75,6 +76,7 @@ public class DTCController implements Initializable {
     @FXML private Label fileInfoLabel;
     @FXML private Label statusLabel;
     @FXML private Label selectedCountLabel;
+    @FXML private VBox emptyStatePane;
 
     private ObservableList<DTCCode> allDTCs = FXCollections.observableArrayList();
     private ObservableList<DTCCode> filteredDTCs = FXCollections.observableArrayList();
@@ -85,6 +87,7 @@ public class DTCController implements Initializable {
         setupFilters();
         setupEventHandlers();
         updateStatistics();
+        updateEmptyState();
         setStatus("Ready - Load a CSV or JSON file to begin");
     }
 
@@ -193,6 +196,7 @@ public class DTCController implements Initializable {
             allDTCs.setAll(loadedDTCs);
             applyFilters();
             updateStatistics();
+            updateEmptyState();
             fileInfoLabel.setText("Loaded: " + file.getName() + " (" + loadedDTCs.size() + " DTCs)");
             setStatus("Successfully loaded " + loadedDTCs.size() + " DTCs");
             exportPdfButton.setDisable(false);
@@ -259,6 +263,7 @@ public class DTCController implements Initializable {
 
         filteredDTCs.setAll(filtered);
         selectedCountLabel.setText("0 selected");
+        updateEmptyState();
     }
 
     @FXML
@@ -320,6 +325,14 @@ public class DTCController implements Initializable {
             totalLabel.setText("Total: " + stats.getOrDefault("Total", 0));
             activeLabel.setText("Active: " + stats.getOrDefault("Active", 0));
             inactiveLabel.setText("Inactive: " + stats.getOrDefault("Inactive", 0));
+        }
+    }
+
+    private void updateEmptyState() {
+        if (emptyStatePane != null) {
+            boolean empty = filteredDTCs.isEmpty();
+            emptyStatePane.setVisible(empty);
+            emptyStatePane.setManaged(empty);
         }
     }
 
